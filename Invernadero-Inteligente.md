@@ -8,4 +8,4 @@ Desarrollar un sistema de monitoreo y control de variables ambientales para cult
 * Eficiencia en el uso de los recursos.
 * Mayor rendimiento (3 a 10 veces mayor que a cielo abierto).
 
-![Diagrama de Bloques](images/DiaBloques.png)
+![Diagrama de Bloques](https://github.com/ncertad/USB-EC3081/images/DiaBloques.png)
